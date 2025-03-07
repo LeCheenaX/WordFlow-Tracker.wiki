@@ -7,4 +7,4 @@
 - [ ] record to custom places of periodic note, rather than to the end.
 
 ## Known Issues
-- [ ] Bullet List recording is not functioning
+- [x] Bullet List recording is not functioning (see 1.0.3)
