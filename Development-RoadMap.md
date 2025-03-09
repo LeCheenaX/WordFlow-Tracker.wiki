@@ -5,6 +5,7 @@
 - [ ] multiple recorders to allow recording metadata and to custom places, and to both daily note and weekly note at the same time. 
 - [ ] additional svg style recording instead of string
 - [ ] record to custom places of periodic note, rather than to the end.
+- [ ] dynamic note folder (thanks to @Moyf at https://github.com/Moyf)
 
 ## Known Issues
 - [x] Bullet List recording is not functioning (see 1.0.3)
