@@ -1,7 +1,7 @@
-## Welcome to the roadmap of WordFlow-Tracker plugin!
+**Welcome to the roadmap of WordFlow-Tracker plugin!**
 
 ## Planned Features
-- [ ] Record to metadata
+- [x] Record to metadata (see 1.1.1)
 - [ ] Multiple recorders to allow recording metadata and to custom places, and to both daily note and weekly note at the same time. 
 - [ ] Additional svg style recording instead of string
 - [x] record to custom places of periodic note, rather than to the end. (see 1.1.0)
