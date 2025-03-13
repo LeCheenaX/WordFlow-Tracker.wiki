@@ -8,6 +8,8 @@
 - [ ] dynamic note folder (thanks to @Moyf at https://github.com/Moyf)
 - [x] Filter files with 0 edits or 0 modified words. (see 1.1.0)
 - [ ] Chinese settings. 
+- [ ] Option to smart recognize which changes have been made per note. For example: "Add heading 'new heading', delete 30 words. "
+- [ ] Option to introduce AI to recoginze the changes made per note. 
 
 ## Known Issues
 - [x] Bullet List recording is not functioning (see 1.0.3)
