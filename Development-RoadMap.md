@@ -2,7 +2,7 @@
 
 ## Planned Features
 - [x] Record to metadata (see 1.1.1)
-- [ ] Multiple recorders to allow recording metadata and to custom places, and to both daily note and weekly note at the same time. 
+- [x] Multiple recorders to allow recording metadata and to custom places, and to both daily note and weekly note at the same time. (see 1.2.0)
 - [ ] Additional svg style recording instead of string
 - [x] record to custom places of periodic note, rather than to the end. (see 1.1.0)
 - [ ] dynamic note folder (thanks to @Moyf at https://github.com/Moyf)
