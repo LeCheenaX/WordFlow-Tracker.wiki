@@ -13,4 +13,5 @@
 
 ## Known Issues
 - [x] Bullet List recording is not functioning (see 1.0.3)
+- [ ] The DocTracker will also track the data(table, list, metadata) updated by Recorder, when the periodic note is on focus and a recording is triggered. 
 - [ ] Hover edits will not be tracked nor recorded at all. (not plan to fix as the API is not provided by Obsidian)
