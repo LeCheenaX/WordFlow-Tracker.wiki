@@ -1,15 +1,21 @@
 **Welcome to the roadmap of WordFlow-Tracker plugin!**
 
 ## Planned Features
-- [x] Record to metadata (see 1.1.1)
+### Recorder options
 - [x] Multiple recorders to allow recording metadata and to custom places, and to both daily note and weekly note at the same time. (see 1.2.0)
-- [ ] Additional svg style recording instead of string
+- [x] dynamic note folder (thanks to @Moyf at https://github.com/Moyf) (see 1.2.3)
+### Recording contents
+- [x] Record to metadata (see 1.1.1)
 - [x] record to custom places of periodic note, rather than to the end. (see 1.1.0)
-- [ ] dynamic note folder (thanks to @Moyf at https://github.com/Moyf)
-- [x] Filter files with 0 edits or 0 modified words. (see 1.1.0)
-- [ ] Chinese settings. 
+### Regular expressions
+- [ ] Additional svg style recording instead of string
+- [ ] Option to record the deleted words, added words, changed words. (changedWords = added words - deleted words, by contrast, editedWords = added + deleted. )
+- [ ] Option to record focused editing time(in table/list) and total editing time (in yaml).
 - [ ] Option to smart recognize which changes have been made per note. For example: "Add heading 'new heading', delete 30 words. "
 - [ ] Option to introduce AI to recoginze the changes made per note. 
+### Miscellaneous
+- [x] Filter files with 0 edits or 0 modified words. (see 1.1.0)
+- [ ] Chinese settings. 
 
 ## Known Issues
 - [x] Bullet List recording is not functioning (see 1.0.3)
