@@ -13,6 +13,12 @@
 - [ ] Option to introduce AI to recoginze the changes made per note. 
 - [x] Additional svg style recording instead of string (see 1.3.0)
 - [x] Option to record the deleted words, added words, changed words. (changedWords = added words - deleted words, by contrast, editedWords = added + deleted. ) (see 1.3.0)
+
+### Display
+- [ ] Custom Status Bar contents
+- [ ] Widget to display timer and other stats
+    - [ ] option to switch on current note or today's total(including stats you are editing that haven't been recorded)
+
 ### Miscellaneous
 - [ ] Chinese settings. 
 - [x] Filter files with 0 edits or 0 modified words. (see 1.1.0)
