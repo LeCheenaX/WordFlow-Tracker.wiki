@@ -9,6 +9,7 @@
 - [x] record to custom places of periodic note, rather than to the end. (see 1.1.0)
 ### Regular expressions
 - [ ] Option to record focused editing time(in table/list) and total editing time (in yaml).
+- [ ] Option to record note title, which can be used as an alias for note path. 
 - [ ] Option to smart recognize which changes have been made per note. For example: "Add heading 'new heading', delete 30 words. "
 - [ ] Option to introduce AI to recoginze the changes made per note. 
 - [x] Additional svg style recording instead of string (see 1.3.0)
