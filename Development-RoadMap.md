@@ -26,4 +26,5 @@
 ## Known Issues
 - [ ] The DocTracker will also track the data(table, list, metadata) updated by Recorder, when the periodic note is on focus and a recording is triggered. 
 - [ ] Hover edits will not be tracked nor recorded at all. (**not planned** to fix as the API is not provided by Obsidian)
+- [ ] False positive console error "Uncaught (in promise) RangeError: Field is not present in this state at e.field()" (**not planned** to fix as this error reporting function provided by Obsidian will not allow hidden field to pass)
 - [x] Bullet List recording is not functioning (see 1.0.3)
