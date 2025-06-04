@@ -1,19 +1,8 @@
 **Welcome to the roadmap of WordFlow-Tracker plugin!**
 
 ## Planned Features
-### Recorder options
-- [x] dynamic note folder (thanks to @Moyf at https://github.com/Moyf) (see 1.2.3)
-- [x] Multiple recorders to allow recording metadata and to custom places, and to both daily note and weekly note at the same time. (see 1.2.0)
-### Recording contents
-- [x] Record to metadata (see 1.1.1)
-- [x] record to custom places of periodic note, rather than to the end. (see 1.1.0)
 ### Regular expressions
-- [ ] Option to record focused editing time(in table/list) and total editing time (in yaml).
-- [ ] Option to record note title, which can be used as an alias for note path. 
-- [ ] Option to smart recognize which changes have been made per note. For example: "Add heading 'new heading', delete 30 words. "
 - [ ] Option to introduce AI to recoginze the changes made per note. 
-- [x] Additional svg style recording instead of string (see 1.3.0)
-- [x] Option to record the deleted words, added words, changed words. (changedWords = added words - deleted words, by contrast, editedWords = added + deleted. ) (see 1.3.0)
 
 ### Display
 - [ ] Custom Status Bar contents
@@ -22,9 +11,33 @@
 
 ### Miscellaneous
 - [ ] Chinese settings. 
-- [x] Filter files with 0 edits or 0 modified words. (see 1.1.0)
+
 ## Known Issues
 - [ ] The DocTracker will also track the data(table, list, metadata) updated by Recorder, when the periodic note is on focus and a recording is triggered. 
-- [ ] Hover edits will not be tracked nor recorded at all. (**not planned** to fix as the API is not provided by Obsidian)
-- [ ] False positive console error "Uncaught (in promise) RangeError: Field is not present in this state at e.field()" (**not planned** to fix as this error reporting function provided by Obsidian will not allow hidden field to pass)
+- [ ] (**Unplanned**) Hover edits will not be tracked nor recorded at all. 
+    - not planned to fix as the API is not provided by Obsidian
+- [ ] (**Unplanned**) False positive console error "Uncaught (in promise) RangeError: Field is not present in this state at e.field()" 
+    - not planned to fix as this error reporting function provided by Obsidian will not allow hidden field to pass
+
+## Completed Features
+### Recorder options
+- [x] dynamic note folder (thanks to @Moyf at https://github.com/Moyf) (see 1.2.3)
+- [x] Multiple recorders to allow recording metadata and to custom places, and to both daily note and weekly note at the same time. (see 1.2.0)
+
+### Recording contents
+- [x] Record to metadata (see 1.1.1)
+- [x] record to custom places of periodic note, rather than to the end. (see 1.1.0)
+
+### Regular expressions
+- [x] Option to record focused editing time(in table/list) and total editing time (in yaml). (see 1.4.0)
+- [x] Option to record note title, which can be used as an alias for note path. (see 1.4.0)
+
+~-[ ]Option to smart recognize which changes have been made per note. For example: "Add heading 'new heading', delete 30 words. "~ (canceled)
+- [x] Additional svg style recording instead of string (see 1.3.0)
+- [x] Option to record the deleted words, added words, changed words. (changedWords = added words - deleted words, by contrast, editedWords = added + deleted. ) (see 1.3.0)
+
+### Miscellaneous
+- [x] Filter files with 0 edits or 0 modified words. (see 1.1.0)
+
+## Fixed Issues
 - [x] Bullet List recording is not functioning (see 1.0.3)
