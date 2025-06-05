@@ -1,13 +1,21 @@
 **Welcome to the roadmap of WordFlow-Tracker plugin!**
 
 ## Planned Features
+### Recorder options
+- [ ] Global timer that will track the reading time, and record to the notes separately. 
+
 ### Regular expressions
+- [ ] Option ${readTime} to record reading time per note, and total reading time.
+    - [ ] ${readEditTime} to combine reading time + editing time per note.
+    - [ ] ${totalReadEditTime} to combine reading total time + editing total time per note.
 - [ ] Option to introduce AI to recoginze the changes made per note. 
 
 ### Display
 - [ ] Custom Status Bar contents
-- [ ] Widget to display timer and other stats
+- [ ] Side bar widget to display timer and other stats
     - [ ] option to switch on current note or today's total(including stats you are editing that haven't been recorded)
+- [ ] Statistics analyzation report(graph, diagram, etc) to visualize your focused time, edited words and edits. 
+    - [ ] Support on per note basis and per tag basis
 
 ### Miscellaneous
 - [ ] Chinese settings. 
