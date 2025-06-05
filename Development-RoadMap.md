@@ -5,7 +5,7 @@
 - [ ] Global timer that will track the reading time, and record to the notes separately. 
 
 ### Regular expressions
-- [ ] Option ${readTime} to record reading time per note, and total reading time.
+- [ ] Option ${readTime} to record reading time per note, and ${totalReadTime} for total reading time.
     - [ ] ${readEditTime} to combine reading time + editing time per note.
     - [ ] ${totalReadEditTime} to combine reading total time + editing total time per note.
 - [ ] Option to introduce AI to recoginze the changes made per note. 
