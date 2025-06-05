@@ -37,8 +37,8 @@
 - [x] record to custom places of periodic note, rather than to the end. (see 1.1.0)
 
 ### Regular expressions
-- [x] Option to record focused editing time(in table/list) and total editing time (in yaml). (see 1.4.0)
-- [x] Option to record note title, which can be used as an alias for note path. (see 1.4.0)
+- [x] Option to record focused editing time(in table/list) and total editing time (in yaml) ([Issue 2](https://github.com/LeCheenaX/WordFlow-Tracker/issues/2)). (see 1.4.0)
+- [x] Option to record note title, which can be used as an alias for note path ([Issue 4](https://github.com/LeCheenaX/WordFlow-Tracker/issues/4)). (see 1.4.0)
 
 ~-[ ]Option to smart recognize which changes have been made per note. For example: "Add heading 'new heading', delete 30 words. "~ (canceled)
 - [x] Additional svg style recording instead of string (see 1.3.0)
