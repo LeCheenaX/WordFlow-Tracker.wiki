@@ -2,6 +2,7 @@
 
 ## Planned Features
 - [ ] Option to introduce AI to recoginze the changes made per note. 
+- [ ] Option to exclude folders or files.
 
 ### Display
 - [ ] Custom Status Bar contents
