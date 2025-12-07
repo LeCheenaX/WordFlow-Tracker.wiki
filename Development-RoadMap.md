@@ -21,7 +21,7 @@
 ## Completed Features
 ### Recorder options
 - [x] Global timer that will track the reading time, and record to the notes separately. (see 1.5.0) 
-- [x] dynamic note folder (thanks to @Moyf at https://github.com/Moyf) (see 1.2.3)
+- [x] dynamic note folder (thanks to [@Moyf](https://github.com/Moyf)) (see 1.2.3)
 - [x] Multiple recorders to allow recording metadata and to custom places, and to both daily note and weekly note at the same time. (see 1.2.0)
 
 ### Recording contents
