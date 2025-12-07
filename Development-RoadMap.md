@@ -2,7 +2,6 @@
 
 ## Planned Features
 - [ ] Option to introduce AI to recoginze the changes made per note. 
-- [ ] Option to exclude folders or files.
 
 ### Display
 - [ ] Custom Status Bar contents
@@ -46,6 +45,8 @@
 
 ### Miscellaneous
 - [x] Filter files with 0 edits or 0 modified words. (see 1.1.0)
+- [x] Option to exclude folders or files ([Issue 7](https://github.com/LeCheenaX/WordFlow-Tracker/issues/7)). (see 1.5.3)
 
 ## Fixed Issues
 - [x] Bullet List recording is not functioning (see 1.0.3)
+- [x] The docWords property may not be updated correctly, if a recording is triggererd too quickly, after switching to the other note ([Issue 8](https://github.com/LeCheenaX/WordFlow-Tracker/issues/8)). (see 1.5.3)
