@@ -5,7 +5,7 @@
 
 ### Display
 - [ ] Statistics analyzation report(graph, diagram, etc) to visualize your focused time, edited words and edits. 
-    - [ ] Support on per note basis and per tag basis
+    - [x] Support on per note basis and per tag basis (see 1.7.0)
 - [ ] Heatmap calendar support.
 
 ## Known Issues
