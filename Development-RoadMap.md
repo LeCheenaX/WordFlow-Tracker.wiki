@@ -6,7 +6,6 @@
 ### Display
 - [ ] Statistics analyzation report(graph, diagram, etc) to visualize your focused time, edited words and edits. 
     - [x] Support on per note basis and per tag basis (see 1.7.0)
-- [ ] Heatmap calendar support.
 
 ## Known Issues
 - [ ] The DocTracker will also track the data(table, list, metadata) updated by Recorder, when the periodic note is on focus and a recording is triggered. 
@@ -41,6 +40,7 @@
 - [x] Side bar widget to display timer and other stats (see 1.5.0)
     - [x] option to switch on current note or today's total(including stats you are editing that haven't been recorded)
 - [x] Custom Status Bar contents (see 1.6.0)
+- [x] Heatmap calendar support (see 2.0.0).
 
 ### Miscellaneous
 - [x] Filter files with 0 edits or 0 modified words. (see 1.1.0)
