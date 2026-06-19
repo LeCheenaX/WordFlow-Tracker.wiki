@@ -1,15 +1,9 @@
 **Welcome to the roadmap of WordFlow-Tracker plugin!**
 
 ## Planned Features
-- [ ] Option to introduce AI to recoginze the changes made per note. 
-
-### Display
-- [ ] Statistics analyzation report(graph, diagram, etc) to visualize your focused time, edited words and edits. 
-    - [x] Support on per note basis and per tag basis (see 1.7.0)
+- [ ] A visualized view for statistics analysis that can be used anywhere in note like dataview. 
 
 ## Known Issues
-- [ ] The DocTracker will also track the data(table, list, metadata) updated by Recorder, when the periodic note is on focus and a recording is triggered. 
-    - temporary workaround: use the excluding feature to avoid undesirable recording data. 
 - [ ] (**Unplanned**) Hover edits will not be tracked nor recorded at all. 
     - not planned to fix as the API is not provided by Obsidian
 - [ ] (**Unplanned**) False positive console error "Uncaught (in promise) RangeError: Field is not present in this state at e.field()" 
@@ -41,6 +35,11 @@
     - [x] option to switch on current note or today's total(including stats you are editing that haven't been recorded)
 - [x] Custom Status Bar contents (see 1.6.0)
 - [x] Heatmap calendar support (see 2.0.0).
+- [x] Statistics analyzation report(graph, diagram, etc) to visualize your focused time, edited words and edits. 
+    - [x] Support on per note basis and per tag basis (see 1.7.0)
+
+### AI Integration
+- [x] Option to introduce AI to recoginze the changes made per note(see 2.0.0). 
 
 ### Miscellaneous
 - [x] Filter files with 0 edits or 0 modified words. (see 1.1.0)
@@ -50,3 +49,5 @@
 ## Fixed Issues
 - [x] Bullet List recording is not functioning (see 1.0.3)
 - [x] The docWords property may not be updated correctly, if a recording is triggererd too quickly, after switching to the other note ([Issue 8](https://github.com/LeCheenaX/WordFlow-Tracker/issues/8)). (see 1.5.3)
+- [x] The DocTracker will also track the data(table, list, metadata) updated by Recorder, when the periodic note is on focus and a recording is triggered. 
+    - temporary workaround: use the excluding feature to avoid undesirable recording data. 
